@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        /* Menu */
+        .menu {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .menu a:hover {
+            color: orange;
+        }
+
+        /* Buttons */
+        .buttons button {
+            padding: 8px 15px;
+            margin-left: 5px;
+            background-color: orange;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hamburger Menu */
+        #check {
+            display: none;
+        }
+
+        .menu-icon {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+
+            .menu {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+                padding: 15px;
+            }
+
+            #check:checked ~ .menu {
+                display: flex;
+            }
+
+            .buttons {
+                display: none;
+                width: 100%;
+                text-align: center;
+                padding: 10px;
+            }
+
+            #check:checked ~ .buttons {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">MyShop</div>
+
+        <input type="checkbox" id="check">
+
+        <label for="check" class="menu-icon">☰</label>
+
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="buttons">
+            <button>Cart</button>
+            <button>Login</button>
+        </div>
+
+    </nav>
+
+</body>
+</html>

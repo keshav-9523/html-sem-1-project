@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC College Admission</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            width: 75%;
+            margin: 15px auto;
+            padding: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 7px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #ddddee;
+        }
+
+        fieldset {
+            margin-top: 15px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>ABC College Admission 2026</h2>
+</header>
+
+<div class="container">
+
+    <h3>Courses and Fees</h3>
+
+    <table>
+        <caption>Available Courses</caption>
+
+        <tr>
+            <th>Course</th>
+            <th>Seats</th>
+            <th>Fees</th>
+        </tr>
+
+        <tr>
+            <td>B.Tech CSE</td>
+            <td>120</td>
+            <td>₹90,000</td>
+        </tr>
+
+        <tr>
+            <td>BCA</td>
+            <td>60</td>
+            <td>₹45,000</td>
+        </tr>
+    </table>
+
+    <form>
+        <fieldset>
+            <legend>Application Form</legend>
+
+            Name:<br>
+            <input type="text" required>
+            <br><br>
+
+            Email:<br>
+            <input type="email" required>
+            <br><br>
+
+            Course:<br>
+            <select>
+                <option>B.Tech CSE</option>
+                <option>BCA</option>
+            </select>
+            <br><br>
+
+            Statement:<br>
+            <textarea rows="5" cols="40"></textarea>
+            <br><br>
+
+            <input type="submit" value="Apply">
+
+        </fieldset>
+    </form>
+
+</div>
+
+<footer>
+    © 2026 ABC College
+</footer>
+
+</body>
+</html>
